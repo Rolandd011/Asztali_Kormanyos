@@ -1,0 +1,94 @@
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #ffffff;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            font-weight: 300; 
+            font-size: 2.5rem;
+            color: #888;
+            margin-bottom: 30px;
+            margin-top: 10px;
+        }
+
+        .alert-box {
+            border-radius: 4px;
+            margin-bottom: 25px;
+            border: 1px solid;
+            overflow: hidden; 
+        }
+
+        .alert-header {
+            padding: 12px 15px;
+            display: flex;
+            align-items: center;
+            font-weight: 700;
+            font-size: 0.95rem;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .alert-header i {
+            margin-right: 10px;
+            font-size: 1.1rem;
+        }
+        
+        .info-icon{
+            background-color: #26a69a;
+            border-color: #9ad6e3;
+        }
+
+        .alert-body {
+            padding: 15px;
+            font-size: 0.9rem;
+            line-height: 1.5;
+            background-color: #fff; 
+        }
+
+        code {
+            background-color: #f3f3f3;
+            border: 1px solid #ddd;
+            border-radius: 3px;
+            padding: 2px 5px;
+            font-family: monospace;
+            color: #555;
+        }
+
+        .alert-body ul {
+            margin-top: 10px;
+            margin-bottom: 0;
+            padding-left: 20px;
+        }
+
+        .alert-body li {
+            margin-bottom: 5px;
+        }
+
+        .alert-info {
+            border-color: #4db6ac;
+        }
+        
+        .alert-info .alert-header {
+            background-color: #e0f7fa;
+            color: #333;
+        }
+
+        .alert-info .alert-header i {
+            color: #26a69a;
+        }
+
+    
+        .alert-warning {
+            border-color: #ffb74d;
+        }
+
+        .alert-warning .alert-header {
+            background-color: #fff3e0; 
+            color: #333;
+        }
+
+        .alert-warning .alert-header i {
+            color: #fb8c00; 
+        }
